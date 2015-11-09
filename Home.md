@@ -21,7 +21,7 @@ Before you push any commit, make sure you run nosetests. The easiest way to do i
     source build/venv/bin/activate
     export PYTHONPATH='/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC'
     pip install -r requirements.txt
-    nosetests --with-coverage --cover-package=KerbMinder Library/Application\ Support/crankd/
+    nosetests --with-coverage --cover-package=ad
 
 It should look like this:
 
@@ -89,4 +89,3 @@ Let's patch subprocess.check_output to return a standard DNS response without "A
             check_output.assert_called_with(['dig', '-t', 'srv', '_ldap._tcp.TEST.COM’])
 
 Is it more clear? It can become pretty messy. But I think it's the best way to do unit testing. I'd love your input -- @ftiff
-
