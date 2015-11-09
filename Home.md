@@ -2,7 +2,7 @@
 # Welcome to the PyMacAd wiki!
 This is where we'll put stuff that don't belong to README.md
 
-Today, we're 2 contributors:
+Today, we're 4 contributors:
 * Peter Bukowinski -- @pmbuko
 * Francois Levaux-Tiffreau -- @ftiff
 * Kyle Crawshaw -- @kylecrawshaw
